@@ -2,6 +2,8 @@
 
 A one-screen product page for **byvalizada**: a cropped puffer jacket in five colours. The jackets stand on a slowly turning ring and the whole page takes the colour of the one in front. The interface is in Azerbaijani.
 
+Live: https://byvalizada.github.io/prototype-clothing-store/
+
 This is a prototype. The menu links, search, bag and order button do not lead anywhere yet.
 
 ## Stack
@@ -21,6 +23,8 @@ npm run dev
 | `npm run typecheck` | Type check only |
 | `npm run build` | Type check and production build into `dist/` |
 | `npm run preview` | Serve the production build locally |
+
+Every push to `main` builds the page and publishes it to GitHub Pages.
 
 ## Where things are
 
