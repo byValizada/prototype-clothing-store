@@ -6,6 +6,12 @@ Live: https://byvalizada.github.io/prototype-clothing-store/
 
 This is a prototype. The menu links, search, bag and order button do not lead anywhere yet.
 
+## Video
+
+A 20 second vertical promo (1080x1920, with sound). Click the cover to play it.
+
+<a href="https://byvalizada.github.io/prototype-clothing-store/media/byvalizada-reel.mp4"><img src="public/media/byvalizada-reel-cover.jpg" width="240" alt="Play the byvalizada promo video"></a>
+
 ## Stack
 
 React 19, TypeScript and Vite. Plain CSS, no UI or animation library.
@@ -34,6 +40,7 @@ Every push to `main` builds the page and publishes it to GitHub Pages.
 | `src/hooks/useOrbit.ts` | The ring: where each jacket stands and how it turns |
 | `src/hooks/useAutoplay.ts` | Moves to the next colour every five seconds |
 | `src/components/` | Navbar, story, ring, buy panel and bottom bar |
+| `public/media/` | Promo video and its cover. The page itself does not load them. |
 | `src/styles/style.css` | All styles, including the phone, tablet and landscape layouts |
 
 ## Behaviour
